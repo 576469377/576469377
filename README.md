@@ -7,16 +7,6 @@
 
 My research focuses on **multimodal reasoning** and **information retrieval**. I am particularly interested in how vision–language agents decide what evidence to seek and how new observations inform their reasoning. In document understanding, I study how models interpret information distributed across text, figures, and tables. A passage may define a quantity, for example, while a chart shows how it varies.
 
-## 🗂️ Selected work
-
-- **[SAGE](https://github.com/VoyageWang/SAGE)** ([AAAI 2027](https://arxiv.org/abs/2612.11154)) — A framework for visual question answering that separates planning from [skill-guided image inspection](https://github.com/VoyageWang/SAGE/blob/main/assets/delegation-example.png).
-
-- **[MiniFrontier](https://github.com/576469377/MiniFrontier)** — A PyTorch testbed for sparse attention and expert routing in compact language and [multimodal models](https://github.com/576469377/MiniFrontier#快速开始).
-
-- **[Doc RAG Evidence](https://github.com/576469377/doc-rag-evidence)** — A PDF question-answering system combining [text and image retrieval](https://github.com/576469377/doc-rag-evidence#检索模式对比) with page-level citations.
-
-- **[Agent2API](https://github.com/576469377/Agent2API)** — A local API gateway for Claude Code and Codex CLI, with model routing and [usage reporting](https://github.com/576469377/Agent2API#网页控制台) across providers.
-
 **SAGE models &amp; training data**
 
 <p>
