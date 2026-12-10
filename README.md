@@ -1,10 +1,11 @@
 <p align="center"><img src="assets/harbor-cover.webp" width="330" alt="Jilin Yu"></p>
 
 <p align="center">
-  <strong>Master’s student at Tsinghua University</strong> · Shenzhen<br>
-  I build visual reasoning agents and retrieval systems for text, charts, and images.<br>
+  I am a master’s student at <strong>Tsinghua University’s Shenzhen International Graduate School</strong>.<br>
   <a href="mailto:yujl24@mails.tsinghua.edu.cn">Email</a> &nbsp;·&nbsp; <a href="https://huggingface.co/yujl24">Hugging Face</a>
 </p>
+
+My research focuses on **multimodal reasoning** and **information retrieval**. I am particularly interested in how vision–language agents decide what evidence to seek and how new observations inform their reasoning. In document understanding, I study how models interpret information distributed across text, figures, and tables. A passage may define a quantity, for example, while a chart shows how it varies.
 
 ## 🗂️ Selected work
 
