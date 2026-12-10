@@ -9,33 +9,13 @@ My research focuses on **multimodal reasoning** and **information retrieval**. I
 
 ## 🗂️ Selected work
 
-<table>
-  <tr>
-    <td width="480" valign="top">
-      <h3><a href="https://github.com/VoyageWang/SAGE">SAGE</a></h3>
-      <p>AAAI 2027 · Visual reasoning</p>
-      <a href="https://arxiv.org/abs/2612.11154" title="Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning"><img alt="Read the SAGE paper on arXiv" src="https://img.shields.io/static/v1?label=&amp;message=Paper&amp;color=AC4737&amp;style=for-the-badge&amp;logo=arxiv&amp;logoColor=white"></a>
-      <a href="https://github.com/VoyageWang/SAGE/blob/main/assets/delegation-example.png"><img alt="View the visual reasoning example" src="https://img.shields.io/static/v1?label=&amp;message=Example&amp;color=285581&amp;style=for-the-badge"></a>
-    </td>
-    <td width="480" valign="top">
-      <h3><a href="https://github.com/576469377/MiniFrontier">MiniFrontier</a></h3>
-      <p>Small vision-language models in PyTorch</p>
-      <a href="https://github.com/576469377/MiniFrontier#快速开始"><img alt="Train a tiny vision-language model on a CPU" src="https://img.shields.io/static/v1?label=&amp;message=CPU+demo&amp;color=285581&amp;style=for-the-badge&amp;logo=pytorch&amp;logoColor=white"></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="480" valign="top">
-      <h3><a href="https://github.com/576469377/doc-rag-evidence">Doc RAG Evidence</a></h3>
-      <p>Evidence retrieval for PDFs</p>
-      <a href="https://github.com/576469377/doc-rag-evidence#检索模式对比"><img alt="Compare four PDF retrieval methods" src="https://img.shields.io/static/v1?label=&amp;message=Retrievers&amp;color=285581&amp;style=for-the-badge"></a>
-    </td>
-    <td width="480" valign="top">
-      <h3><a href="https://github.com/576469377/Agent2API">Agent2API</a></h3>
-      <p>Local gateway for model APIs</p>
-      <a href="https://github.com/576469377/Agent2API#网页控制台"><img alt="Open the model-routing console preview" src="https://img.shields.io/static/v1?label=&amp;message=Console&amp;color=285581&amp;style=for-the-badge"></a>
-    </td>
-  </tr>
-</table>
+- **[SAGE](https://github.com/VoyageWang/SAGE)** (AAAI 2027) selects a reusable skill for each visual subtask it delegates. [Paper](https://arxiv.org/abs/2612.11154) · [Visual example](https://github.com/VoyageWang/SAGE/blob/main/assets/delegation-example.png)
+
+- **[MiniFrontier](https://github.com/576469377/MiniFrontier)** implements scaled-down language and vision–language models in PyTorch. [CPU quick start](https://github.com/576469377/MiniFrontier#快速开始)
+
+- **[Doc RAG Evidence](https://github.com/576469377/doc-rag-evidence)** answers questions about PDFs and cites the passages or figures it used. [Retrieval methods](https://github.com/576469377/doc-rag-evidence#检索模式对比)
+
+- **[Agent2API](https://github.com/576469377/Agent2API)** connects OpenAI- and Anthropic-compatible clients to multiple model providers. [Console preview](https://github.com/576469377/Agent2API#网页控制台)
 
 **SAGE models &amp; training data**
 
