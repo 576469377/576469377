@@ -1,30 +1,37 @@
-<h1 align="center">Jilin Yu 👋</h1>
+<p><img src="assets/harbor-cover.webp" width="100%" alt="Jilin Yu. A harbor scene with a magnifying lens trained on a workboat."></p>
 
-<p align="center">Master’s student at <strong>Tsinghua University</strong> in Shenzhen</p>
+When a model answers a question about an image, I want to know **where it looked**. I’m a master’s student at **Tsinghua University** in Shenzhen. I build agents that use tools to inspect images and retrieval systems that trace an answer back to a passage, chart, or table.
 
-<p align="center">
-  <a href="mailto:yujl24@mails.tsinghua.edu.cn"><img alt="Email Jilin at yujl24@mails.tsinghua.edu.cn" src="https://img.shields.io/badge/Email-yujl24%40mails.tsinghua.edu.cn-346B70?style=flat-square&amp;labelColor=263B47"></a>
-  <a href="https://huggingface.co/yujl24"><img alt="Jilin on Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-yujl24-725722?style=flat-square&amp;logo=huggingface&amp;logoColor=FFD060&amp;labelColor=263B47"></a>
-</p>
+[✉ Email](mailto:yujl24@mails.tsinghua.edu.cn) &nbsp;·&nbsp; [🤗 Hugging Face](https://huggingface.co/yujl24)
 
-I work on language and vision-language models. I’m interested in how agents use tools to inspect images and how retrieval systems find the evidence behind an answer.
+## 🧭 SAGE <sub>· AAAI 2027</sub>
 
-## 🔬 Research
+*Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning*
 
-**[SAGE](https://github.com/VoyageWang/SAGE)** · AAAI 2027
+We trained 4B and 9B orchestrators to decide when an image needs a closer look. The orchestrator gives a subagent a task and a visual skill for carrying it out. The subagent sends back a short report, sometimes with the image crop that answers the question.
 
-A 4B or 9B orchestrator decides when an image needs a closer look. It delegates that inspection to a subagent with a visual skill and uses the returned evidence to answer. [Paper](https://arxiv.org/abs/2612.11154) · [Training data](https://huggingface.co/datasets/yujl24/SAGE-SFT-8K)
-
-## 🛠 Projects
-
-- **[MiniFrontier](https://github.com/576469377/MiniFrontier)** — Small PyTorch models for experimenting with sparse attention, expert routing, and multimodal training on a single GPU.
-- **[Doc RAG Evidence](https://github.com/576469377/doc-rag-evidence)** — A multimodal retrieval system that answers questions about PDFs and cites the text, charts, or tables it used.
+**[Paper](https://arxiv.org/abs/2612.11154)** · [Code](https://github.com/VoyageWang/SAGE) · Models [4B](https://huggingface.co/yujl24/SAGE-4B) / [9B](https://huggingface.co/yujl24/SAGE-9B) · [Training data](https://huggingface.co/datasets/yujl24/SAGE-SFT-8K)
 
 <details>
-<summary>🧰 Toolbox &amp; GitHub stats</summary>
+<summary><strong>See one run</strong> · What color is the lettering on the boat?</summary>
 
-**Tools** · `Python` · `JavaScript` · `Java` · `Git`
+The subagent uses the <code>region_crop_read</code> skill to enlarge the lettering on the hull. It sends the crop back to the orchestrator, which answers <strong>red</strong>.
 
-[![GitHub followers](https://img.shields.io/github/followers/576469377?style=flat-square&label=Followers&color=346B70)](https://github.com/576469377?tab=followers) [![GitHub stars](https://img.shields.io/github/stars/576469377?style=flat-square&label=Stars&color=725722)](https://github.com/576469377?tab=repositories)
+<p><a href="https://github.com/VoyageWang/SAGE/blob/main/assets/delegation-example.png"><img width="480" alt="The SAGE paper’s boat example, from the original harbor photo to the close-up of the red lettering." src="https://raw.githubusercontent.com/VoyageWang/SAGE/a4a752124080d1a01e4c381fb935da9f0df928f5/assets/delegation-example.png"></a></p>
+</details>
 
+## 🛠 On my workbench
+
+**[MiniFrontier](https://github.com/576469377/MiniFrontier)** &nbsp;·&nbsp; [Run the CPU example ↗](https://github.com/576469377/MiniFrontier#快速开始)<br>
+Train a tiny vision-language model from scratch with PyTorch, save a checkpoint, and pick up where you left off.
+
+**[Doc RAG Evidence](https://github.com/576469377/doc-rag-evidence)** &nbsp;·&nbsp; [Compare retrievers ↗](https://github.com/576469377/doc-rag-evidence#检索模式对比)<br>
+Ask about a chart or table in a PDF and follow the citations back to the document. Four retrievers can search the text or the page images.
+
+<details>
+<summary>Tools &amp; repositories</summary>
+
+<code>Python</code> <code>JavaScript</code> <code>Java</code> <code>Git</code>
+
+[Explore my other repositories ↗](https://github.com/576469377?tab=repositories)
 </details>
