@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/harbor-cover.webp" width="330" alt="Jilin Yu"></p>
+<p align="center"><img src="assets/harbor-cover.webp" width="100%" alt="Jilin Yu"></p>
 
 <p align="center">
   I am a master’s student at <strong>Tsinghua University’s Shenzhen International Graduate School</strong>.<br>
@@ -10,30 +10,31 @@ My research focuses on **multimodal reasoning** and **information retrieval**. I
 ## 🗂️ Selected work
 
 <table>
-  <thead>
-    <tr>
-      <th align="left" width="190">Project</th>
-      <th align="left" width="640">Start here</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong><a href="https://github.com/VoyageWang/SAGE">SAGE</a></strong><br><sub>AAAI 2027</sub></td>
-      <td><a href="https://arxiv.org/abs/2612.11154" title="Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning">Read the paper</a> · <a href="https://github.com/VoyageWang/SAGE/blob/main/assets/delegation-example.png">See a visual skill in action</a></td>
-    </tr>
-    <tr>
-      <td><strong><a href="https://github.com/576469377/MiniFrontier">MiniFrontier</a></strong><br><sub>Model training</sub></td>
-      <td><a href="https://github.com/576469377/MiniFrontier#快速开始">Train a tiny vision-language model on a CPU</a></td>
-    </tr>
-    <tr>
-      <td><strong><a href="https://github.com/576469377/doc-rag-evidence">Doc RAG Evidence</a></strong><br><sub>Document retrieval</sub></td>
-      <td><a href="https://github.com/576469377/doc-rag-evidence#检索模式对比">Compare four ways to search a PDF</a></td>
-    </tr>
-    <tr>
-      <td><strong><a href="https://github.com/576469377/Agent2API">Agent2API</a></strong><br><sub>Model serving</sub></td>
-      <td><a href="https://github.com/576469377/Agent2API#网页控制台">Explore the multi-provider API console</a></td>
-    </tr>
-  </tbody>
+  <tr>
+    <td width="480" valign="top">
+      <h3><a href="https://github.com/VoyageWang/SAGE">SAGE</a></h3>
+      <p>AAAI 2027 · Visual reasoning</p>
+      <a href="https://arxiv.org/abs/2612.11154" title="Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning"><img alt="Read the SAGE paper on arXiv" src="https://img.shields.io/static/v1?label=&amp;message=Paper&amp;color=AC4737&amp;style=for-the-badge&amp;logo=arxiv&amp;logoColor=white"></a>
+      <a href="https://github.com/VoyageWang/SAGE/blob/main/assets/delegation-example.png"><img alt="View the visual reasoning example" src="https://img.shields.io/static/v1?label=&amp;message=Example&amp;color=285581&amp;style=for-the-badge"></a>
+    </td>
+    <td width="480" valign="top">
+      <h3><a href="https://github.com/576469377/MiniFrontier">MiniFrontier</a></h3>
+      <p>Small vision-language models in PyTorch</p>
+      <a href="https://github.com/576469377/MiniFrontier#快速开始"><img alt="Train a tiny vision-language model on a CPU" src="https://img.shields.io/static/v1?label=&amp;message=CPU+demo&amp;color=285581&amp;style=for-the-badge&amp;logo=pytorch&amp;logoColor=white"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="480" valign="top">
+      <h3><a href="https://github.com/576469377/doc-rag-evidence">Doc RAG Evidence</a></h3>
+      <p>Evidence retrieval for PDFs</p>
+      <a href="https://github.com/576469377/doc-rag-evidence#检索模式对比"><img alt="Compare four PDF retrieval methods" src="https://img.shields.io/static/v1?label=&amp;message=Retrievers&amp;color=285581&amp;style=for-the-badge"></a>
+    </td>
+    <td width="480" valign="top">
+      <h3><a href="https://github.com/576469377/Agent2API">Agent2API</a></h3>
+      <p>Local gateway for model APIs</p>
+      <a href="https://github.com/576469377/Agent2API#网页控制台"><img alt="Open the model-routing console preview" src="https://img.shields.io/static/v1?label=&amp;message=Console&amp;color=285581&amp;style=for-the-badge"></a>
+    </td>
+  </tr>
 </table>
 
 **SAGE models &amp; training data**
@@ -48,9 +49,11 @@ My research focuses on **multimodal reasoning** and **information retrieval**. I
 
 <a href="https://github.com/search?q=author%3A576469377&amp;type=commits">
   <picture>
-    <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=576469377&amp;timezone=Asia%2FShanghai&amp;theme=dark&amp;card_width=300&amp;card_height=170&amp;background=0D1117&amp;border=3D444D&amp;stroke=3D444D&amp;ring=83BCFA&amp;fire=FF966E&amp;currStreakLabel=9DC9FF&amp;hide_total_contributions=true">
-    <source media="(max-width: 900px)" srcset="https://streak-stats.demolab.com/?user=576469377&amp;timezone=Asia%2FShanghai&amp;theme=default&amp;card_width=300&amp;card_height=170&amp;background=FFFFFF&amp;border=D1D9E0&amp;stroke=D1D9E0&amp;ring=205C98&amp;fire=C14C28&amp;currStreakLabel=225583&amp;hide_total_contributions=true">
+    <source media="(max-width: 550px) and (prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=576469377&amp;timezone=Asia%2FShanghai&amp;theme=dark&amp;card_width=300&amp;card_height=170&amp;background=0D1117&amp;border=3D444D&amp;stroke=3D444D&amp;ring=83BCFA&amp;fire=FF966E&amp;currStreakLabel=9DC9FF&amp;hide_total_contributions=true">
+    <source media="(max-width: 550px)" srcset="https://streak-stats.demolab.com/?user=576469377&amp;timezone=Asia%2FShanghai&amp;theme=default&amp;card_width=300&amp;card_height=170&amp;background=FFFFFF&amp;border=D1D9E0&amp;stroke=D1D9E0&amp;ring=205C98&amp;fire=C14C28&amp;currStreakLabel=225583&amp;hide_total_contributions=true">
+    <source media="(max-width: 1050px) and (prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=576469377&amp;timezone=Asia%2FShanghai&amp;theme=dark&amp;card_width=495&amp;card_height=170&amp;background=0D1117&amp;border=3D444D&amp;stroke=3D444D&amp;ring=83BCFA&amp;fire=FF966E&amp;currStreakLabel=9DC9FF">
+    <source media="(max-width: 1050px)" srcset="https://streak-stats.demolab.com/?user=576469377&amp;timezone=Asia%2FShanghai&amp;theme=default&amp;card_width=495&amp;card_height=170&amp;background=FFFFFF&amp;border=D1D9E0&amp;stroke=D1D9E0&amp;ring=205C98&amp;fire=C14C28&amp;currStreakLabel=225583">
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=576469377&amp;timezone=Asia%2FShanghai&amp;theme=dark&amp;card_width=830&amp;card_height=170&amp;background=0D1117&amp;border=3D444D&amp;stroke=3D444D&amp;ring=83BCFA&amp;fire=FF966E&amp;currStreakLabel=9DC9FF">
-    <img alt="Jilin Yu’s GitHub contribution streaks. Open public commits." src="https://streak-stats.demolab.com/?user=576469377&amp;timezone=Asia%2FShanghai&amp;theme=default&amp;card_width=830&amp;card_height=170&amp;background=FFFFFF&amp;border=D1D9E0&amp;stroke=D1D9E0&amp;ring=205C98&amp;fire=C14C28&amp;currStreakLabel=225583">
+    <img width="100%" alt="Jilin Yu’s GitHub contribution streaks. Open public commits." src="https://streak-stats.demolab.com/?user=576469377&amp;timezone=Asia%2FShanghai&amp;theme=default&amp;card_width=830&amp;card_height=170&amp;background=FFFFFF&amp;border=D1D9E0&amp;stroke=D1D9E0&amp;ring=205C98&amp;fire=C14C28&amp;currStreakLabel=225583">
   </picture>
 </a>
