@@ -7,6 +7,14 @@
 
 My research focuses on **multimodal reasoning** and **information retrieval**. I am particularly interested in how vision–language agents decide what evidence to seek and how new observations inform their reasoning. In document understanding, I study how models interpret information distributed across text, figures, and tables. A passage may define a quantity, for example, while a chart shows how it varies.
 
+## 📰 News
+
+- **2026-12-07** · We released the [SAGE inference code](https://github.com/VoyageWang/SAGE), [4B](https://huggingface.co/yujl24/SAGE-4B) and [9B](https://huggingface.co/yujl24/SAGE-9B) checkpoints, and the [SFT-8K training set](https://huggingface.co/datasets/yujl24/SAGE-SFT-8K).
+- **2026-12-02** · I added [MiniInkling-2](https://github.com/576469377/MiniFrontier/pull/11) to MiniFrontier, with a 1.59M-parameter model that trains on a CPU.
+- **2026-11-30** · Our [SAGE paper](https://arxiv.org/abs/2612.11154) was accepted to the AAAI 2027 Main Technical Track.
+- **2026-09-16** · [Agent2API v0.2.0](https://github.com/576469377/Agent2API/blob/main/CHANGELOG.md#020---2026-09-16) introduced a web console for monitoring API usage.
+- **2026-01-23** · [Doc RAG Evidence v1.2.1](https://github.com/576469377/doc-rag-evidence/blob/main/VERSION.md) added parallel indexing of PDF pages with ColPali.
+
 **SAGE models &amp; training data**
 
 <p>
