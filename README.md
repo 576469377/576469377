@@ -9,13 +9,13 @@ My research focuses on **multimodal reasoning** and **information retrieval**. I
 
 ## 🗂️ Selected work
 
-- **[SAGE](https://github.com/VoyageWang/SAGE)** ([AAAI 2027](https://arxiv.org/abs/2612.11154)) — To answer a question about an image, one model can ask another to [zoom in and read small text](https://github.com/VoyageWang/SAGE/blob/main/assets/delegation-example.png).
+- **[SAGE](https://github.com/VoyageWang/SAGE)** ([AAAI 2027](https://arxiv.org/abs/2612.11154)) — A framework for visual question answering that separates planning from [skill-guided image inspection](https://github.com/VoyageWang/SAGE/blob/main/assets/delegation-example.png).
 
-- **[MiniFrontier](https://github.com/576469377/MiniFrontier)** — [Train a tiny vision–language model on a CPU](https://github.com/576469377/MiniFrontier#快速开始) or explore compact PyTorch versions of Qwen and DeepSeek.
+- **[MiniFrontier](https://github.com/576469377/MiniFrontier)** — A PyTorch testbed for sparse attention and expert routing in compact language and [multimodal models](https://github.com/576469377/MiniFrontier#快速开始).
 
-- **[Doc RAG Evidence](https://github.com/576469377/doc-rag-evidence)** — Ask about a chart in a PDF. The app [searches text and page images](https://github.com/576469377/doc-rag-evidence#检索模式对比) and shows the page it used.
+- **[Doc RAG Evidence](https://github.com/576469377/doc-rag-evidence)** — A PDF question-answering system combining [text and image retrieval](https://github.com/576469377/doc-rag-evidence#检索模式对比) with page-level citations.
 
-- **[Agent2API](https://github.com/576469377/Agent2API)** — Use Claude Code or Codex CLI with models from several providers and [track usage in one local dashboard](https://github.com/576469377/Agent2API#网页控制台).
+- **[Agent2API](https://github.com/576469377/Agent2API)** — A local API gateway for Claude Code and Codex CLI, with model routing and [usage reporting](https://github.com/576469377/Agent2API#网页控制台) across providers.
 
 **SAGE models &amp; training data**
 
