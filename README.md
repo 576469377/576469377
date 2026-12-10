@@ -36,7 +36,7 @@ My research focuses on **multimodal reasoning** and **information retrieval**. I
   </tbody>
 </table>
 
-**SAGE models &amp; training data** &nbsp;·&nbsp; <sub>30-day downloads on Hugging Face</sub>
+**SAGE models &amp; training data**
 
 <p>
   <a href="https://huggingface.co/yujl24/SAGE-4B"><img alt="SAGE-4B model and its 30-day download count" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2Fyujl24%2FSAGE-4B&amp;query=%24.downloads&amp;label=4B&amp;logo=huggingface&amp;logoColor=FFD44A&amp;labelColor=25384F&amp;color=225B8F&amp;style=flat-square"></a>
