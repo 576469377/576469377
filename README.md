@@ -1,37 +1,55 @@
-<p><img src="assets/harbor-cover.webp" width="100%" alt="Jilin Yu. A harbor scene with a magnifying lens trained on a workboat."></p>
+<p align="center"><img src="assets/harbor-cover.webp" width="330" alt="Jilin Yu"></p>
 
-When a model answers a question about an image, I want to know **where it looked**. I’m a master’s student at **Tsinghua University** in Shenzhen. I build agents that use tools to inspect images and retrieval systems that trace an answer back to a passage, chart, or table.
+<p align="center">
+  <strong>Master’s student at Tsinghua University</strong> · Shenzhen<br>
+  I build visual reasoning agents and retrieval systems for text, charts, and images.<br>
+  <a href="mailto:yujl24@mails.tsinghua.edu.cn">Email</a> &nbsp;·&nbsp; <a href="https://huggingface.co/yujl24">Hugging Face</a>
+</p>
 
-[✉ Email](mailto:yujl24@mails.tsinghua.edu.cn) &nbsp;·&nbsp; [🤗 Hugging Face](https://huggingface.co/yujl24)
+## 🗂️ Selected work
 
-## 🧭 SAGE <sub>· AAAI 2027</sub>
+<table>
+  <thead>
+    <tr>
+      <th align="left" width="190">Project</th>
+      <th align="left" width="640">Start here</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong><a href="https://github.com/VoyageWang/SAGE">SAGE</a></strong><br><sub>AAAI 2027</sub></td>
+      <td><a href="https://arxiv.org/abs/2612.11154" title="Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning">Read the paper</a> · <a href="https://github.com/VoyageWang/SAGE/blob/main/assets/delegation-example.png">See a visual skill in action</a></td>
+    </tr>
+    <tr>
+      <td><strong><a href="https://github.com/576469377/MiniFrontier">MiniFrontier</a></strong><br><sub>Model training</sub></td>
+      <td><a href="https://github.com/576469377/MiniFrontier#快速开始">Train a tiny vision-language model on a CPU</a></td>
+    </tr>
+    <tr>
+      <td><strong><a href="https://github.com/576469377/doc-rag-evidence">Doc RAG Evidence</a></strong><br><sub>Document retrieval</sub></td>
+      <td><a href="https://github.com/576469377/doc-rag-evidence#检索模式对比">Compare four ways to search a PDF</a></td>
+    </tr>
+    <tr>
+      <td><strong><a href="https://github.com/576469377/Agent2API">Agent2API</a></strong><br><sub>Model serving</sub></td>
+      <td><a href="https://github.com/576469377/Agent2API#网页控制台">Explore the multi-provider API console</a></td>
+    </tr>
+  </tbody>
+</table>
 
-*Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning*
+**SAGE models &amp; training data** &nbsp;·&nbsp; <sub>30-day downloads on Hugging Face</sub>
 
-We trained 4B and 9B orchestrators to decide when an image needs a closer look. The orchestrator gives a subagent a task and a visual skill for carrying it out. The subagent sends back a short report, sometimes with the image crop that answers the question.
+<p>
+  <a href="https://huggingface.co/yujl24/SAGE-4B"><img alt="SAGE-4B model and its 30-day download count" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2Fyujl24%2FSAGE-4B&amp;query=%24.downloads&amp;label=4B&amp;logo=huggingface&amp;logoColor=FFD44A&amp;labelColor=25384F&amp;color=225B8F&amp;style=flat-square"></a>
+  <a href="https://huggingface.co/yujl24/SAGE-9B"><img alt="SAGE-9B model and its 30-day download count" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2Fyujl24%2FSAGE-9B&amp;query=%24.downloads&amp;label=9B&amp;logo=huggingface&amp;logoColor=FFD44A&amp;labelColor=25384F&amp;color=225B8F&amp;style=flat-square"></a>
+  <a href="https://huggingface.co/datasets/yujl24/SAGE-SFT-8K"><img alt="SAGE-SFT-8K dataset and its 30-day download count" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2Fyujl24%2FSAGE-SFT-8K&amp;query=%24.downloads&amp;label=SFT-8K&amp;logo=huggingface&amp;logoColor=FFD44A&amp;labelColor=25384F&amp;color=225B8F&amp;style=flat-square"></a>
+</p>
 
-**[Paper](https://arxiv.org/abs/2612.11154)** · [Code](https://github.com/VoyageWang/SAGE) · Models [4B](https://huggingface.co/yujl24/SAGE-4B) / [9B](https://huggingface.co/yujl24/SAGE-9B) · [Training data](https://huggingface.co/datasets/yujl24/SAGE-SFT-8K)
+## 📈 GitHub activity
 
-<details>
-<summary><strong>See one run</strong> · What color is the lettering on the boat?</summary>
-
-The subagent uses the <code>region_crop_read</code> skill to enlarge the lettering on the hull. It sends the crop back to the orchestrator, which answers <strong>red</strong>.
-
-<p><a href="https://github.com/VoyageWang/SAGE/blob/main/assets/delegation-example.png"><img width="480" alt="The SAGE paper’s boat example, from the original harbor photo to the close-up of the red lettering." src="https://raw.githubusercontent.com/VoyageWang/SAGE/a4a752124080d1a01e4c381fb935da9f0df928f5/assets/delegation-example.png"></a></p>
-</details>
-
-## 🛠 On my workbench
-
-**[MiniFrontier](https://github.com/576469377/MiniFrontier)** &nbsp;·&nbsp; [Run the CPU example ↗](https://github.com/576469377/MiniFrontier#快速开始)<br>
-Train a tiny vision-language model from scratch with PyTorch, save a checkpoint, and pick up where you left off.
-
-**[Doc RAG Evidence](https://github.com/576469377/doc-rag-evidence)** &nbsp;·&nbsp; [Compare retrievers ↗](https://github.com/576469377/doc-rag-evidence#检索模式对比)<br>
-Ask about a chart or table in a PDF and follow the citations back to the document. Four retrievers can search the text or the page images.
-
-<details>
-<summary>Tools &amp; repositories</summary>
-
-<code>Python</code> <code>JavaScript</code> <code>Java</code> <code>Git</code>
-
-[Explore my other repositories ↗](https://github.com/576469377?tab=repositories)
-</details>
+<a href="https://github.com/search?q=author%3A576469377&amp;type=commits">
+  <picture>
+    <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=576469377&amp;timezone=Asia%2FShanghai&amp;theme=dark&amp;card_width=300&amp;card_height=170&amp;background=0D1117&amp;border=3D444D&amp;stroke=3D444D&amp;ring=83BCFA&amp;fire=FF966E&amp;currStreakLabel=9DC9FF&amp;hide_total_contributions=true">
+    <source media="(max-width: 900px)" srcset="https://streak-stats.demolab.com/?user=576469377&amp;timezone=Asia%2FShanghai&amp;theme=default&amp;card_width=300&amp;card_height=170&amp;background=FFFFFF&amp;border=D1D9E0&amp;stroke=D1D9E0&amp;ring=205C98&amp;fire=C14C28&amp;currStreakLabel=225583&amp;hide_total_contributions=true">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=576469377&amp;timezone=Asia%2FShanghai&amp;theme=dark&amp;card_width=830&amp;card_height=170&amp;background=0D1117&amp;border=3D444D&amp;stroke=3D444D&amp;ring=83BCFA&amp;fire=FF966E&amp;currStreakLabel=9DC9FF">
+    <img alt="Jilin Yu’s GitHub contribution streaks. Open public commits." src="https://streak-stats.demolab.com/?user=576469377&amp;timezone=Asia%2FShanghai&amp;theme=default&amp;card_width=830&amp;card_height=170&amp;background=FFFFFF&amp;border=D1D9E0&amp;stroke=D1D9E0&amp;ring=205C98&amp;fire=C14C28&amp;currStreakLabel=225583">
+  </picture>
+</a>
